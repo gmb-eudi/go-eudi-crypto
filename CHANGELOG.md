@@ -3,6 +3,18 @@
 Notable changes to this library, newest first. Versions are git tags; this file is written
 for whoever bumps the dependency.
 
+## v0.0.11
+
+**Requires Go 1.27.5** (was 1.27.4), so a consumer on an older toolchain will not build this version. No source change: no signature and no message text.
+
+### Changed
+
+- `github.com/lestrrat-go/jwx/v3` v3.4.0 → v3.5.1. A consumer gets jwx's own changes with it: `jwe.Decrypt` refuses an
+  AES-CBC ciphertext larger than `jwe.WithCBCBufferSize` (256 MiB by default) before allocating for it, where it used to
+  allocate up to about three times the ciphertext first; a `jwt.Serializer` with a signing step may be shared between
+  goroutines and no longer changes the caller's protected headers. `lestrrat-go/dsig` v1.5.0 and `golang.org/x/sys`
+  v0.51.0 come with it.
+
 ## v0.0.10
 
 **Requires Go 1.27.4** (was 1.27.2), so a consumer on an older toolchain will not build this version. No source change: no signature and no message text.
