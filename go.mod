@@ -3,7 +3,7 @@ module github.com/gmb-eudi/go-eudi-crypto
 go 1.27.5
 
 require (
-	github.com/lestrrat-go/jwx/v3 v3.5.2
+	github.com/lestrrat-go/jwx/v3 v3.6.1
 	github.com/veraison/go-cose v1.3.0
 )
 
@@ -14,8 +14,8 @@ require (
 	github.com/lestrrat-go/blackmagic v1.0.4 // indirect
 	github.com/lestrrat-go/dsig v1.5.0 // indirect
 	github.com/lestrrat-go/dsig-secp256k1 v1.0.0 // indirect
-	github.com/lestrrat-go/httpcc v1.0.1 // indirect
-	github.com/lestrrat-go/httprc/v3 v3.0.6 // indirect
+	github.com/lestrrat-go/httpcc v1.0.2 // indirect
+	github.com/lestrrat-go/httprc/v3 v3.0.7 // indirect
 	github.com/lestrrat-go/option/v2 v2.0.0 // indirect
 	github.com/segmentio/asm v1.2.1 // indirect
 	github.com/valyala/fastjson v1.6.10 // indirect
